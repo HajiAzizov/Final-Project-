@@ -1,0 +1,99 @@
+﻿@model UIProductVM
+
+<section class="container py-5 products-main">
+    <div class="row g-4">
+        <!-- LEFT SIDEBAR -->
+        <div class="col-lg-3">
+            <div class="filter-sidebar p-3 bg-white rounded shadow-sm">
+                <h5 class="mb-3">FILTER BY</h5>
+                <hr />
+
+                <!-- Search -->
+                <div class="mb-4 position-relative">
+                    <h6 class="fw-bold mb-2">Search</h6>
+                    <div class="input-group">
+                        <input type="text" id="liveSearchInput" class="form-control" placeholder="Search by name..." autocomplete="off" />
+                        <button id="searchBtn" class="btn btn-outline-secondary" type="button">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Genres -->
+                <div class="mb-4">
+                    <h6 class="fw-bold mb-2">Genres</h6>
+                    @foreach (var item in Model.Genres)
+                    {
+                        <div class="form-check">
+                            <input class="form-check-input filter-genre" type="checkbox" id="genre_@item.Id" value="@item.Id" />
+                            <label class="form-check-label" for="genre_@item.Id">@item.Name</label>
+                        </div>
+                    }
+                </div>
+
+                <!-- Price -->
+                <div class="mb-4">
+                    <h6 class="fw-bold mb-2">Price</h6>
+                    <div class="range-slider d-flex align-items-center">
+                        <input type="number" class="form-control me-2" id="priceMin" min="0" max="100000" value="0" style="width: 80px;" />
+                        <span>-</span>
+                        <input type="number" class="form-control ms-2" id="priceMax" min="0" max="100000" value="100000" style="width: 80px;" />
+                    </div>
+                    <button id="filterPriceBtn" class="btn btn-dark btn-sm mt-2 w-100">Filter</button>
+                </div>
+
+                <!-- Authors -->
+                <div>
+                    <h6 class="fw-bold mb-2">Authors</h6>
+                    @foreach (var item in Model.Authors)
+                    {
+                        <div class="form-check">
+                            <input class="form-check-input filter-author" type="checkbox" id="author_@item.Id" value="@item.Id" />
+                            <label class="form-check-label" for="author_@item.Id">@item.FullName</label>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT PRODUCTS -->
+        <div class="col-lg-9">
+            <div class="row g-4" id="productsContainer">
+                @for (int i = 0; i < Model.Products.Count; i++)
+                {
+                    var product = Model.Products[i];
+                    var hiddenClass = i < 3 ? "" : "d-none more-product";
+
+                    <div class="col-lg-4 @hiddenClass"
+                         data-genres="@string.Join(',', product.GenreIds ?? new List<int>())"
+                         data-authors="@string.Join(',', product.AuthorIds ?? new List<int>())"
+                         data-price="@product.Price">
+                        <div class="product-main-item">
+                            <img src="/uploads/products/@product.Img" alt="@product.Name" />
+                            <h2>@product.Name</h2>
+                            <h4>@string.Join(", ", product.Authors)</h4>
+                            <div class="product-main-item-bottom">
+                                <i class="fa-regular fa-cart-plus" style="cursor:pointer;"
+                                   onclick="location.href='@Url.Action("Add", "Basket", new { productId = product.Id })'">
+                                </i>
+                                <h3>$@product.Price.ToString("F2")</h3>
+                                <i class="fa-regular fa-heart" style="cursor:pointer;"
+                                   onclick="location.href='@Url.Action("Add", "Wishlist", new { productId = product.Id })'"
+                                   title="Add to Wishlist"></i>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+
+            @if (Model.Products.Count > 3)
+            {
+                <section class="text-center py-3">
+                    <button id="showMoreBtn" class="btn btn-outline-dark px-4">
+                        Show More <i class="fa-solid fa-arrow-down"></i>
+                    </button>
+                </section>
+            }
+        </div>
+    </div>
+</section>

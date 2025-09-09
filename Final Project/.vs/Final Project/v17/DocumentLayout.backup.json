@@ -1,0 +1,485 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\viewmodels\\admin\\genre\\genreeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\viewmodels\\admin\\genre\\genreeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\viewmodels\\admin\\genre\\genrecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\viewmodels\\admin\\genre\\genrecreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\viewmodels\\admin\\futuredbook\\featuredbookcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\viewmodels\\admin\\futuredbook\\featuredbookcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\viewmodels\\admin\\author\\authoreditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\viewmodels\\admin\\author\\authoreditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\viewmodels\\admin\\author\\authorcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\viewmodels\\admin\\author\\authorcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\viewmodels\\admin\\team\\teameditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\viewmodels\\admin\\team\\teameditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\viewmodels\\admin\\team\\teamcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\viewmodels\\admin\\team\\teamcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\views\\shared\\components\\popularbook\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\views\\shared\\components\\popularbook\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\views\\shared\\components\\featuredbook\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\views\\shared\\components\\featuredbook\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\areas\\admin\\views\\bestsellingbook\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\areas\\admin\\views\\bestsellingbook\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\areas\\admin\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\areas\\admin\\views\\about\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\viewmodels\\admin\\product\\productcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\viewmodels\\admin\\product\\productcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\areas\\admin\\views\\genre\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\areas\\admin\\views\\genre\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\areas\\admin\\views\\genre\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\areas\\admin\\views\\genre\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\areas\\admin\\views\\genre\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\areas\\admin\\views\\genre\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\wwwroot\\assets\\js\\product.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\wwwroot\\assets\\js\\product.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\views\\shared\\components\\basket\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\views\\shared\\components\\basket\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\services\\basketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\services\\basketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\services\\interfaces\\ibasketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\services\\interfaces\\ibasketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|c:\\users\\haji\\desktop\\final project last update\\final project\\final project\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4706F9C2-291E-41F1-BE92-F41A59A2D531}|Final Project\\Final Project.csproj|solutionrelative:final project\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Final Project\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABoBAAAAAAAAAAAvwMcAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T06:08:49.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TeamEditVM.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Team\\TeamEditVM.cs",
+              "RelativeDocumentMoniker": "Final Project\\ViewModels\\Admin\\Team\\TeamEditVM.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Team\\TeamEditVM.cs",
+              "RelativeToolTip": "Final Project\\ViewModels\\Admin\\Team\\TeamEditVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:07:37.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TeamCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Team\\TeamCreateVM.cs",
+              "RelativeDocumentMoniker": "Final Project\\ViewModels\\Admin\\Team\\TeamCreateVM.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Team\\TeamCreateVM.cs",
+              "RelativeToolTip": "Final Project\\ViewModels\\Admin\\Team\\TeamCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:06:47.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Views\\Shared\\Components\\PopularBook\\Default.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Views\\Shared\\Components\\PopularBook\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Views\\Shared\\Components\\PopularBook\\Default.cshtml",
+              "RelativeToolTip": "Final Project\\Views\\Shared\\Components\\PopularBook\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T09:03:14.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
+              "RelativeToolTip": "Final Project\\Views\\Shared\\Components\\FeaturedBook\\Default.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T09:03:06.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Final Project\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Final Project\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T07:23:31.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Final Project\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T07:34:41.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Program.cs",
+              "RelativeDocumentMoniker": "Final Project\\Program.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Program.cs",
+              "RelativeToolTip": "Final Project\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAvwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T11:35:10.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthorEditVM.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Author\\AuthorEditVM.cs",
+              "RelativeDocumentMoniker": "Final Project\\ViewModels\\Admin\\Author\\AuthorEditVM.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Author\\AuthorEditVM.cs",
+              "RelativeToolTip": "Final Project\\ViewModels\\Admin\\Author\\AuthorEditVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:08:18.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GenreEditVM.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Genre\\GenreEditVM.cs",
+              "RelativeDocumentMoniker": "Final Project\\ViewModels\\Admin\\Genre\\GenreEditVM.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Genre\\GenreEditVM.cs",
+              "RelativeToolTip": "Final Project\\ViewModels\\Admin\\Genre\\GenreEditVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:09:49.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenreCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Genre\\GenreCreateVM.cs",
+              "RelativeDocumentMoniker": "Final Project\\ViewModels\\Admin\\Genre\\GenreCreateVM.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Genre\\GenreCreateVM.cs",
+              "RelativeToolTip": "Final Project\\ViewModels\\Admin\\Genre\\GenreCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:08:58.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FeaturedBookCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\FuturedBook\\FeaturedBookCreateVM.cs",
+              "RelativeDocumentMoniker": "Final Project\\ViewModels\\Admin\\FuturedBook\\FeaturedBookCreateVM.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\FuturedBook\\FeaturedBookCreateVM.cs",
+              "RelativeToolTip": "Final Project\\ViewModels\\Admin\\FuturedBook\\FeaturedBookCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T09:02:07.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthorCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Author\\AuthorCreateVM.cs",
+              "RelativeDocumentMoniker": "Final Project\\ViewModels\\Admin\\Author\\AuthorCreateVM.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Author\\AuthorCreateVM.cs",
+              "RelativeToolTip": "Final Project\\ViewModels\\Admin\\Author\\AuthorCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T08:59:45.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\BestSellingBook\\Index.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Areas\\Admin\\Views\\BestSellingBook\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\BestSellingBook\\Index.cshtml",
+              "RelativeToolTip": "Final Project\\Areas\\Admin\\Views\\BestSellingBook\\Index.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwCsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T07:42:48.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\About\\Index.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Areas\\Admin\\Views\\About\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\About\\Index.cshtml",
+              "RelativeToolTip": "Final Project\\Areas\\Admin\\Views\\About\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T07:48:56.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Product\\ProductCreateVM.cs",
+              "RelativeDocumentMoniker": "Final Project\\ViewModels\\Admin\\Product\\ProductCreateVM.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\ViewModels\\Admin\\Product\\ProductCreateVM.cs",
+              "RelativeToolTip": "Final Project\\ViewModels\\Admin\\Product\\ProductCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T07:27:29.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Final Project\\Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Services\\ProductService.cs",
+              "RelativeToolTip": "Final Project\\Services\\ProductService.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwEUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T07:26:25.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Final Project\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T07:21:25.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Final Project\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T07:21:24.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Genre\\Create.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Areas\\Admin\\Views\\Genre\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Genre\\Create.cshtml",
+              "RelativeToolTip": "Final Project\\Areas\\Admin\\Views\\Genre\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T07:21:10.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Genre\\Index.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Areas\\Admin\\Views\\Genre\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Genre\\Index.cshtml",
+              "RelativeToolTip": "Final Project\\Areas\\Admin\\Views\\Genre\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T07:20:33.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Genre\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Areas\\Admin\\Views\\Genre\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Areas\\Admin\\Views\\Genre\\Edit.cshtml",
+              "RelativeToolTip": "Final Project\\Areas\\Admin\\Views\\Genre\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T07:20:31.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Final Project\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAKUAAAAAAAAAAIAwwLsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-12T07:17:38.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "product.js",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\wwwroot\\assets\\js\\product.js",
+              "RelativeDocumentMoniker": "Final Project\\wwwroot\\assets\\js\\product.js",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\wwwroot\\assets\\js\\product.js",
+              "RelativeToolTip": "Final Project\\wwwroot\\assets\\js\\product.js",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAAAIwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-07-10T10:10:22.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BasketService.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Services\\BasketService.cs",
+              "RelativeDocumentMoniker": "Final Project\\Services\\BasketService.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Services\\BasketService.cs",
+              "RelativeToolTip": "Final Project\\Services\\BasketService.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAgwMUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T08:39:04.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Views\\Shared\\Components\\Basket\\Default.cshtml",
+              "RelativeDocumentMoniker": "Final Project\\Views\\Shared\\Components\\Basket\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Views\\Shared\\Components\\Basket\\Default.cshtml",
+              "RelativeToolTip": "Final Project\\Views\\Shared\\Components\\Basket\\Default.cshtml",
+              "ViewState": "AgIAABABAAAAAAAAAAAwwDMBAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-10T08:54:26.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BasketController.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Controllers\\BasketController.cs",
+              "RelativeDocumentMoniker": "Final Project\\Controllers\\BasketController.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Controllers\\BasketController.cs",
+              "RelativeToolTip": "Final Project\\Controllers\\BasketController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwDUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T08:50:46.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "Final Project\\Controllers\\PaymentController.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "Final Project\\Controllers\\PaymentController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAYwFMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T08:44:08.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IBasketService.cs",
+              "DocumentMoniker": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Services\\Interfaces\\IBasketService.cs",
+              "RelativeDocumentMoniker": "Final Project\\Services\\Interfaces\\IBasketService.cs",
+              "ToolTip": "C:\\Users\\Haji\\Desktop\\Final Project Last Update\\Final Project\\Final Project\\Services\\Interfaces\\IBasketService.cs",
+              "RelativeToolTip": "Final Project\\Services\\Interfaces\\IBasketService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T08:43:43.5Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
